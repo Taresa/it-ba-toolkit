@@ -1,0 +1,4 @@
+# Real project work does not belong in this repository
+/projects/
+*.vtt
+!/examples/**/*.vtt

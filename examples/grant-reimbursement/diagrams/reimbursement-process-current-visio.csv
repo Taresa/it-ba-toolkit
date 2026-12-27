@@ -1,0 +1,16 @@
+Process Step ID,Process Step Description,Next Step ID,Connector Label,Shape Type,Function,Phase,Alt Text,Source,To confirm
+P01,Costs to claim,P02,,Start,Community partner,Submit,Costs to claim,business-case.md,
+P02,Email request spreadsheet and receipts,P03,,Process,Community partner,Submit,Email request spreadsheet and receipts,"business-case.md; interview-1.vtt 00:00:15",
+P03,Check that receipts are there,P04,,Process,Program Coordinator,Check,Check that receipts are there,interview-1.vtt 00:00:15,
+P04,Type totals into tracker,P05,,Process,Program Coordinator,Check,Type totals into tracker,interview-1.vtt 00:00:15,Order when items are missing (Q-25)
+P05,Anything missing?,"P06,P08","Yes,No",Decision,Program Coordinator,Check,Anything missing?,interview-1.vtt 00:00:15,
+P06,Email partner back,P07,,Process,Program Coordinator,Check,Email partner back,interview-1.vtt 00:00:15,
+P07,Send what is missing (inferred - confirm),P03,,Process,Community partner,Check,Send what is missing (inferred - confirm),interview-1.vtt 00:00:15 (back and forth only),What happens if never sent (Q-08)
+P08,"Over $2,500?","P09,P10","Yes,No (inferred - confirm)",Decision,Program Coordinator,Approve,"Over $2,500?","interview-1.vtt 00:00:42, 00:04:10",Limit (Q-02); path at or under it (Q-01)
+P09,Approve request,P10,,Process,Program Manager,Approve,Approve request,interview-1.vtt 00:00:42,What happens if not approved (Q-06)
+P10,Forward request to finance,P11,,Process,Program Coordinator,Pay,Forward request to finance,business-case.md (says program staff),Coordinator as the one who forwards is inferred; method (Q-50)
+P11,Pay from AFRS,P12,,Process,Finance,Pay,Pay from AFRS,interview-2.vtt 00:01:30,Steps before payment and returns (Q-13; Q-14)
+P12,Request paid,,,End,Finance,Pay,Request paid,interview-2.vtt 00:01:30,
+S01,Partner wants payment status,S02,,Start,Community partner,Status calls,Partner wants payment status,business-case.md,
+S02,Call to ask where the payment is,S03,,Process,Community partner,Status calls,Call to ask where the payment is,"business-case.md; interview-1.vtt 00:01:25",Who answers and how (Q-10)
+S03,Call ends (inferred - confirm),,,End,Community partner,Status calls,Call ends (inferred - confirm),,Outcome of the call is not described

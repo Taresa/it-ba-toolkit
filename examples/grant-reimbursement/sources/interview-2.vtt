@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:08.000 --> 00:00:30.000
+<v Program Manager>The delay is mostly incomplete packets. If the form wouldn't let them submit without receipts, we'd fix most of it.
+
+00:00:31.000 --> 00:00:50.000
+<v Finance Analyst>I'd disagree a bit. Some costs don't have receipts, like mileage. If you block submission you'll block legitimate requests.
+
+00:00:51.000 --> 00:01:02.000
+<v Program Manager>Fair. We'd need some way to handle that. I don't know what yet.
+
+00:01:30.000 --> 00:01:52.000
+<v Finance Analyst>We pay from the AFRS side. I can't promise anything automatic. Somebody could mark it paid by hand, or we could send a file weekly, maybe.
+
+00:02:15.000 --> 00:02:35.000
+<v Program Manager>I want the same person who entered or checked a request to never be the one who approves it.
+
+00:03:00.000 --> 00:03:22.000
+<v Program Manager>Partners are small organizations. Some are on phones, and some staff use screen readers, so it has to work for them.
+
+00:03:40.000 --> 00:03:58.000
+<v Finance Analyst>If it gets rejected they need to know why, and be able to fix it without starting over.
