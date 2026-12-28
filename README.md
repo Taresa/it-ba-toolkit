@@ -1,13 +1,15 @@
-# ba-toolkit
+# it-ba-toolkit
 
-An assistant for IT project business analysts, from pre-initiation to project close, aligned to BABOK v3.
+An assistant for business analysts who work in IT departments, from pre-initiation to project close, aligned to BABOK v3.
 
-This is an early draft.
+It helps a BA work between the business teams who need something and the engineering team who builds it. This is an early draft.
+
+You need Claude Code. You do not need Python or any other programming tool.
 
 ## Install (Claude Code)
 ```
-/plugin marketplace add Taresa/ba-toolkit
-/plugin install ba-toolkit@ba-toolkit
+/plugin marketplace add Taresa/it-ba-toolkit
+/plugin install it-ba-toolkit@it-ba-toolkit
 ```
 Open Claude Code in a folder for your project, put transcripts and documents in `sources/`, and say what you need.
 
@@ -28,8 +30,8 @@ Open Claude Code in a folder for your project, put transcripts and documents in 
 A typical run: transcripts, then gaps and interview questions, then the business view (SMEs approve), then detailed requirements, prototype and SME changes (SMEs accept), then engineering handoff, build support and closure.
 
 ## Rules
-- Use only AI tools your agency has approved. People review everything before it is shared.
-- No names or health details in outputs. Prototypes use made-up data.
+- Use only AI tools your organization has approved. People review everything before it is shared.
+- No names or sensitive personal details in outputs. Prototypes use made-up data.
 - Keep real project files out of this repository.
 - The artifact list and data classifications in `skills/ba-project/references/` are placeholders.
 

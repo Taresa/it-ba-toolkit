@@ -27,7 +27,7 @@ If the BA did not name one, pick it and say why in a sentence.
 - Give a two or three sentence text description below each diagram, for accessibility and for readers who cannot render it.
 
 ## Delivering
-Return a fenced `mermaid` block. It renders in GitHub and many Markdown tools. For Word or Visio users, tell them to paste it into a Mermaid editor approved by their agency and export an image. Mermaid has no true BPMN; if BPMN is required, say so and give a numbered step list with roles and gateways to build in their BPMN tool.
+Return a fenced `mermaid` block. It renders in GitHub and many Markdown tools. For Word or Visio users, tell them to paste it into a Mermaid editor approved by their organization and export an image. Mermaid has no true BPMN; if BPMN is required, say so and give a numbered step list with roles and gateways to build in their BPMN tool.
 
 ## In a project
 Follow [data rules](../ba-project/references/data-rules.md). Save each diagram as `diagrams/<name>-<current|future>.md` with its status, sources, the diagram, the text description and open questions.

@@ -1,7 +1,7 @@
 {
-  "name": "ba-toolkit",
+  "name": "it-ba-toolkit",
   "owner": { "name": "Taresa" },
   "plugins": [
-    { "name": "ba-toolkit", "source": "./", "description": "Skills for IT project business analysts." }
+    { "name": "it-ba-toolkit", "source": "./", "description": "Skills for business analysts in IT departments." }
   ]
 }

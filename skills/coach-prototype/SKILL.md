@@ -13,9 +13,9 @@ Follow [data rules](../ba-project/references/data-rules.md). Work from approved 
 
 ## Ground rules
 State these at the start:
-- Made-up data only. No real names, health information, credentials or agency system connections.
+- Made-up data only. No real names, sensitive personal information, credentials or connections to the organization's systems.
 - Runs on their own computer. Do not publish or deploy it, or push it to a public repository.
-- Use only tools their agency has approved. If unsure, check before installing anything.
+- Use only tools their organization has approved. If unsure, check before installing anything.
 
 ## Steps
 1. **Name the question.** "What do we want the business team to confirm or reject?" One sentence.
