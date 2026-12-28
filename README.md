@@ -4,7 +4,7 @@ An assistant for business analysts who work in IT departments, from pre-initiati
 
 It helps a BA work between the business teams who need something and the engineering team who builds it. This is an early draft.
 
-You need Claude Code. You do not need Python or any other programming tool.
+You need Claude Code. The skills do not need Python. Installing from GitHub may need Git on your machine.
 
 ## Install (Claude Code)
 ```
