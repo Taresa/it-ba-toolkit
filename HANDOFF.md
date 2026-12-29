@@ -1,6 +1,6 @@
 # Handoff: it-ba-toolkit
 
-Last updated: 2026-12-28
+Last updated: 2026-12-29
 
 ## Start on another computer
 1. `git clone https://github.com/Taresa/it-ba-toolkit`
@@ -25,7 +25,7 @@ Saved assistant memory and personal instructions stay on the old computer. Copy 
 On made-up transcripts: project setup, gap finding, business view, diagrams, requirements, the approval gate and review (including the new line-by-line checks).
 
 ## Not tested
-- `coach-prototype`, `manage-changes`, `engineering-handoff`, `close-project`
+- `coach-prototype`, `manage-changes`, `engineering-handoff`, `close-project` when loaded as a plugin or used by a real BA. Their instructions were walked through on 2026-12-29 with simulated replies (findings below)
 - The shorter one-pager and the revised Visio table
 - Importing the table into Visio
 - Installing the plugin from GitHub on a BA's machine
@@ -33,10 +33,17 @@ On made-up transcripts: project setup, gap finding, business view, diagrams, req
 
 The sample one-pager in `examples/` predates the length fix.
 
+## Walkthrough findings (2026-12-29)
+- Gate 2 means "requirements approved" in some places and "prototype accepted" in others.
+- `engineering-handoff` does not mention the requirements review verdict.
+- `coach-prototype` has no rule for disputed or undecided points.
+- `manage-changes` impact list omits the handoff and one-pager, and does not add new questions to the gaps list.
+- `close-project` names no file for UAT scenarios or readiness.
+
 ## Questions to answer
 1. Can BAs get Claude Code, install Git and add plugins from public GitHub?
-2. Do SMEs and engineering need Word files, or is Markdown enough?
-3. Where do project files live (SharePoint, Jira, Azure DevOps)?
+2. Answered 2026-12-29: SMEs and engineering prefer Word files. The toolkit writes Markdown only.
+3. Answered 2026-12-29: project files live in SharePoint.
 4. Projects only, or also enhancements and support tickets?
 5. Agile, waterfall or both?
 6. What must engineering receive to accept a handoff?
@@ -48,8 +55,8 @@ The sample one-pager in `examples/` predates the length fix.
 - Requirements templates, Visio edition, a pilot BA and project
 
 ## Next steps
-1. Answer questions 1 to 3.
-2. Test the four untested skills.
+1. Test the install on a BA machine (question 1).
+2. Fix the walkthrough findings and add a Word output route that needs no Python.
 3. Replace the placeholder artifact list.
 
 ## Related
