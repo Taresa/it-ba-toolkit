@@ -19,7 +19,7 @@ Business analysts in IT departments turn conversations with business teams into 
 4. **Detailed requirements:** generated from the approved view. Functional and non-functional requirements, business rules, acceptance criteria, diagrams, traceability.
 5. **Prototype:** BA builds it in Claude Code with coaching.
 6. **SME feedback:** SMEs try it; the BA records changes, updates requirements and prototype together, and repeats.
-7. **Gate 2:** SMEs accept the prototype.
+7. **Gate 2:** SMEs accept the detailed requirements and prototype (requirements alone if no prototype was built).
 8. **Engineering handoff:** engineering requirements, diagrams, prototype, decisions, open questions, and what is faked.
 
 ## What we will build

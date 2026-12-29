@@ -27,6 +27,13 @@ State these at the start:
 7. **Check** keyboard navigation, visible labels and readable contrast, and label the screen "PROTOTYPE - sample data".
 8. **Walk through** with business SMEs. They try a task without the screen being explained. Record it and keep the transcript.
 
+## Disputed or undecided points
+A screen makes a guess look decided, so never build one answer as if it were settled.
+- Log it in `analysis/gaps-and-questions.md` with a Q ID: each position by role, and who decides.
+- In the prototype, label the spot "NOT DECIDED (Q-nn)". If comparing the options is the question being tested, show them one after another and say none is chosen.
+- The BA does not settle a business dispute by picking an option; take it to whoever decides.
+- List points still open when recording Gate 2, as conditions of the acceptance.
+
 ## SME change rounds
 1. Log each piece of feedback in `prototype/feedback-log.md`: round, who (role), what, type (fix, change, new scope, question), decision, requirement IDs.
 2. New scope goes to the business to decide, through `manage-changes`, before it is built.

@@ -28,7 +28,7 @@ Mixed: agree epics and business rules up front, then write and test detailed req
 
 ## Approvers
 - Gate 1 (business view and epics): business SMEs. Proposed: Program Manager, Program Coordinator, Finance Analyst. Program Director's role in this gate is open (Q-19).
-- Gate 2 (detailed requirements): business SMEs.
+- Gate 2 (detailed requirements and prototype): business SMEs.
 
 ## Where things are
 | Artifact | File | State |

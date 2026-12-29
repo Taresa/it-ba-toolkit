@@ -25,20 +25,13 @@ Saved assistant memory and personal instructions stay on the old computer. Copy 
 On made-up transcripts: project setup, gap finding, business view, diagrams, requirements, the approval gate and review (including the new line-by-line checks).
 
 ## Not tested
-- `coach-prototype`, `manage-changes`, `engineering-handoff`, `close-project` when loaded as a plugin or used by a real BA. Their instructions were walked through on 2026-12-29 with simulated replies (findings below)
+- `coach-prototype`, `manage-changes`, `engineering-handoff`, `close-project` when loaded as a plugin or used by a real BA. Their instructions were walked through on 2026-12-29 with simulated replies (the five gaps found are fixed; the fixes are untested)
 - The shorter one-pager and the revised Visio table
 - Importing the table into Visio
 - Installing the plugin from GitHub on a BA's machine
 - The Copilot instructions
 
 The sample one-pager in `examples/` predates the length fix.
-
-## Walkthrough findings (2026-12-29)
-- Gate 2 means "requirements approved" in some places and "prototype accepted" in others.
-- `engineering-handoff` does not mention the requirements review verdict.
-- `coach-prototype` has no rule for disputed or undecided points.
-- `manage-changes` impact list omits the handoff and one-pager, and does not add new questions to the gaps list.
-- `close-project` names no file for UAT scenarios or readiness.
 
 ## Questions to answer
 1. Can BAs get Claude Code, install Git and add plugins from public GitHub?
@@ -56,7 +49,7 @@ The sample one-pager in `examples/` predates the length fix.
 
 ## Next steps
 1. Test the install on a BA machine (question 1).
-2. Fix the walkthrough findings and add a Word output route that needs no Python.
+2. Add a Word output route that needs no Python.
 3. Replace the placeholder artifact list.
 
 ## Related

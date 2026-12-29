@@ -20,5 +20,11 @@ Read [references/project-layout.md](references/project-layout.md), [references/a
 
 Before moving to a new phase, list what is still missing. The BA decides whether to move on; record the decision.
 
+## Gates
+- **Gate 1:** business SMEs approve the business view and epics.
+- **Gate 2:** business SMEs accept the detailed requirements together with the prototype. If no prototype was built, they accept the requirements, and the approvals log says so.
+
+Agreeing the requirements before a prototype exists is not Gate 2.
+
 ## Approvals
 Record only what the BA tells you happened: what was approved, by which role, the date, the file and any conditions. Never mark something approved yourself. If an approved file changes later, say the approval needs to be confirmed again.

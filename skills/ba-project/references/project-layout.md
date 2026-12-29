@@ -10,7 +10,7 @@ diagrams/        one Markdown file per diagram
 prototype/       prototype.html, feedback-log.md
 changes/         change-log.md
 handoff/         engineering-handoff.md
-closure/         evaluation.md, lessons-learned.md
+closure/         uat-scenarios.md, readiness.md, evaluation.md, lessons-learned.md
 ```
 
 Create folders as they are needed. If there is no `project.md`, offer to set one up, but do not block the request.
